@@ -43,6 +43,7 @@ const DC = require('./lib/donchian_channels')
 const StochRSI = require('./lib/stochastic_rsi')
 const EMAVolume = require('./lib/ema_vol')
 const NATR = require('./lib/normalised_atr')
+const CCI = require('./lib/cci')
 
 module.exports = {
   Indicator,
@@ -87,5 +88,6 @@ module.exports = {
   WMA,
   DC,
   StochRSI,
-  EMAVolume
+  EMAVolume,
+  CCI
 }
